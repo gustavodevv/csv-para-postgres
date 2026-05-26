@@ -1,0 +1,22 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Variáveis de ambiente reais
+.env
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Arquivos de dados reais
+# Mantém apenas os arquivos auxiliares da pasta dados.
+dados/*.csv
+dados/**/*.csv
+
+# Sistema/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
